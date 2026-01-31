@@ -1,6 +1,5 @@
 <div align="center">
-  <img src="brand/logo-512.png" width="180" alt="SyncBoost Logo">
-  <h1>📚 SyncBoost Wiki</h1>
+  <h1>📚 The All in One SyncBoost Wiki</h1>
   <p>
     <b>Complete documentation for SyncBoost - The Ultimate Server Performance Optimizer</b>
   </p>
